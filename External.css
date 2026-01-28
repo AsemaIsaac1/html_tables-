@@ -1,0 +1,68 @@
+
+   
+ body{
+   
+  font-family:"times new roman";
+   
+        background-color:#ffffff;
+		}
+		*{
+	color : #000066;
+}
+ h1 {  
+        color:#990066;
+        }
+ p{
+	  padding:15px;
+       color:#009900;
+	   border-color:#000099;
+	   border-style:solid;
+	   width:200px;
+	   height:30px;
+      }
+a:link {
+	   color:#000066;
+	text-decoration:none;
+	}
+a:visited {
+		color:#CC0000;
+		}
+ a:hover {
+      background-color:blue;
+      color:#00ffFF;
+      text-decoration:underline;
+		}
+a:active{
+	  background-color:#99CC00;
+	}
+span{
+	 color:#00CC00;
+	}
+#top_header{
+			background:yellow;
+			border:solid 2px #FFFF00;
+			padding:10px;
+			}
+#big_wrapper{
+	border : 1px solid #002f00;
+	margin : 10px auto;
+	width : 1000px;
+}
+#top_menu{
+         background-color:#000000;
+		 color:#FFFFFF;
+		 }
+#top_menu li{
+          display:inline-block;
+		  list-style:none;
+		  padding:20px;
+		  font:"Times New Roman" 14px bold;
+		  }
+		  footer{
+                 text-align:right;
+				 }
+								
+								
+						   
+						   
+       
